@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "gta5phone",
+  "version": "${version}",
+  "name": "GTA 5 Phone",
+  "description": "Внутриигровой смартфон в стиле GTA 5 (iFruit), меню лобби, ставки на пляже и генератор гоночной трассы для Minecraft 1.21.1.",
+  "authors": [
+    "SBRM13"
+  ],
+  "license": "MIT",
+  "icon": "assets/gta5phone/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.gta5phone.Gta5PhoneMod"
+    ],
+    "client": [
+      "net.gta5phone.Gta5PhoneClient"
+    ]
+  },
+  "mixins": [
+    "gta5phone.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

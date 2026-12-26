@@ -1,0 +1,42 @@
+{
+  "phone_open": {
+    "sounds": [
+      {
+        "name": "gta5phone:phone_open",
+        "stream": false
+      }
+    ]
+  },
+  "phone_close": {
+    "sounds": [
+      {
+        "name": "gta5phone:phone_close",
+        "stream": false
+      }
+    ]
+  },
+  "phone_nav": {
+    "sounds": [
+      {
+        "name": "gta5phone:phone_nav",
+        "stream": false
+      }
+    ]
+  },
+  "phone_select": {
+    "sounds": [
+      {
+        "name": "gta5phone:phone_select",
+        "stream": false
+      }
+    ]
+  },
+  "phone_back": {
+    "sounds": [
+      {
+        "name": "gta5phone:phone_back",
+        "stream": false
+      }
+    ]
+  }
+}
